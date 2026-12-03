@@ -12,7 +12,7 @@ Skills are tools and capabilities that AI agents can use to perform tasks, from 
 
 Explore skills by category:
 
-- [**Marketing & SEO**](docs/marketing-seo.md) (156 skills)
+- [**Marketing & SEO**](docs/marketing-seo.md) (176 skills)
 - [**Frontend & Design**](docs/frontend-design.md) (360 skills)
 - [**Mobile Development**](docs/mobile-development.md) (16 skills)
 - [**Backend & Database**](docs/backend-database.md) (59 skills)
