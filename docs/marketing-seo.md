@@ -2,7 +2,7 @@
 
 > [← Back to Main Index](../README.md)
 
-A collection of **156** Marketing & SEO skills for AI agents.
+A collection of **176** Marketing & SEO skills for AI agents.
 
 ### vercel-react-best-practices
 
@@ -1579,3 +1579,234 @@ Comprehensive guide for type-safe URL query state management with nuqs in Next.j
 
 ---
 
+## SocialMediaScraper public social research workflows
+
+These 20 original MIT Skills cover creator, competitor, comment, campaign and content research. The documented installation is `npx skills add aistudio12/socialmediascraper-skills`; select the workflow for your task. This command is documentation, not an installation claim for this contribution. Live data requires customer-owned OAuth/API credentials, a prepaid balance and per-operation spending approval. Check the [current API catalogue](https://socialmediascraper.org/apis/) and [pricing](https://socialmediascraper.org/pricing/) before executing. Preserve pagination cursors, source links, errors and coverage limits.
+
+Synthetic no-execution prompt: “Plan a two-creator comparison from public URLs, make no network or data calls, use USD 0, and list the evidence fields and missing inputs.” This illustrates a planning request; it is not a claim that a client or provider query was executed. [Official website](https://socialmediascraper.org/) · [Developer documentation](https://socialmediascraper.org/docs/).
+
+### facebook-ad-creative-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/facebook-ad-creative-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Research supported public Facebook Ad Library records with SocialMediaScraper to compare ad messages, creative themes and available transcripts.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### instagram-reels-audit
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/instagram-reels-audit/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Audit a bounded sample of Instagram Reels using SocialMediaScraper to compare formats, topics and visible engagement with source links.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### linkedin-company-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/linkedin-company-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Research public LinkedIn company information, posts and advertised jobs with SocialMediaScraper to prepare a sourced business-research brief.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### pinterest-board-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/pinterest-board-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Use SocialMediaScraper public Pinterest search, board and pin metadata to research content themes and organize a source-linked inspiration brief.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### reddit-product-feedback
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/reddit-product-feedback/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Analyze relevant public Reddit discussions with SocialMediaScraper to identify product questions, objections and feature requests with cited examples.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-content-change-report
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-content-change-report/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Compare an authorized saved baseline with a new bounded SocialMediaScraper public-content sample to report observed additions and metric changes.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-campaign-report
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-campaign-report/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Build a source-backed report for a defined social media campaign using SocialMediaScraper, comparing an authorized cohort of campaign posts and clearly separating platform metrics, missing coverage and attribution limits.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-comment-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-comment-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Analyze supported public social media comments with SocialMediaScraper for recurring questions, objections, customer feedback and source-backed social listening.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-competitor-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-competitor-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Research competitors’ public social profiles, posts and videos with SocialMediaScraper and create a source-backed content strategy comparison.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-content-brief
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-content-brief/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Turn a bounded sample of public social posts and audience questions into original content briefs with SocialMediaScraper, linking each proposed angle to evidence and distinguishing content gaps from unmeasured market demand.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-creator-discovery
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-creator-discovery/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Find and compare relevant creators using SocialMediaScraper public profile/search/post APIs, with sourced shortlists and clear selection criteria.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-faq-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-faq-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Research recurring customer questions in supported public social comments with SocialMediaScraper and draft a cited FAQ backlog, separating audience evidence from answers that require verified first-party product or policy sources.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### social-media-transcript-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-transcript-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Retrieve available public video transcripts with SocialMediaScraper for source-backed summaries, video research and retrieval-augmented generation.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### socialmediascraper-api
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/socialmediascraper-api/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Retrieve public social media profiles, posts, comments and video transcripts through SocialMediaScraper MCP or the REST API for creator discovery, competitor research, social listening and RAG.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### threads-topic-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/threads-topic-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Research public Threads discussions using SocialMediaScraper search, profiles/posts and exact post details, with sourced themes and coverage limits.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### tiktok-creator-shortlist
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/tiktok-creator-shortlist/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Find relevant TikTok creators with SocialMediaScraper public search, profiles and video evidence; produce a sourced shortlist for human review.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### tiktok-shop-product-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/tiktok-shop-product-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Compare supported TikTok Shop product listings and public review samples through SocialMediaScraper for product and merchandising research.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### x-brand-conversation-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/x-brand-conversation-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Use SocialMediaScraper X/Twitter public search and post/profile data to create an evidence-backed topic or brand conversation brief.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### youtube-sponsor-research
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-sponsor-research/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Research sponsorship evidence returned by SocialMediaScraper YouTube video sponsor and metadata operations for a sourced partnership-research list.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+### youtube-video-evidence-brief
+
+> by [aistudio12](https://github.com/aistudio12) · [📜 Source](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/youtube-video-evidence-brief/SKILL.md) · [💻 Repo](https://github.com/aistudio12/socialmediascraper-skills)
+
+Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question.
+
+Free MIT instructions; live data requires customer authentication and a prepaid API balance. See the linked Skill for its task workflow, evidence output and limitations. [Official documentation](https://socialmediascraper.org/docs/) · [Pricing](https://socialmediascraper.org/pricing/).
+
+---
+
+## SocialMediaScraper source license
+
+The 20 SocialMediaScraper Skill descriptions above are reproduced from the linked immutable upstream source under its MIT license. This notice applies to those additions, not to unrelated entries in this directory. [Original license](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/LICENSE).
+
+> MIT License
+> 
+> Copyright (c) 2026 SocialMediaScraper
+> 
+> Permission is hereby granted, free of charge, to any person obtaining a copy
+> of this software and associated documentation files (the "Software"), to deal
+> in the Software without restriction, including without limitation the rights
+> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is
+> furnished to do so, subject to the following conditions:
+> 
+> The above copyright notice and this permission notice shall be included in all
+> copies or substantial portions of the Software.
+> 
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+> SOFTWARE.
