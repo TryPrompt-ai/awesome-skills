@@ -2,7 +2,7 @@
 
 > [← Back to Main Index](../README.md)
 
-A collection of **156** Marketing & SEO skills for AI agents.
+A collection of **157** Marketing & SEO skills for AI agents.
 
 ### vercel-react-best-practices
 
@@ -1579,3 +1579,10 @@ Comprehensive guide for type-safe URL query state management with nuqs in Next.j
 
 ---
 
+### giky-paid-social-concepts
+
+> by [shisan12323](https://github.com/shisan12323) · [📜 Source](https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-paid-social-concepts/SKILL.md) · [💻 Repo](https://github.com/shisan12323/giky-api-visual-planner)
+
+Plan paired visual backgrounds for two paid-social concepts while keeping composition and placement comparable. Give Gemini CLI the two angles, placements and brand constraints, then get a pair of briefs, supported settings and a quote from the public [Giky API](https://gikyapi.com/) catalog. Generation separately requires authentication, prepaid credits, and approval.
+
+---
